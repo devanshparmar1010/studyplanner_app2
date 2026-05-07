@@ -43,3 +43,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Windows ephemeral (auto-generated, not needed in repo)
+windows/flutter/ephemeral/
